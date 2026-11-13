@@ -80,7 +80,8 @@
     {
       "name": "HackTheBurgh XIII",
       "date": "November 2026",
-      "status": "Selected participant",
+      "status": "3× Finalist",
+      "description": "In 24 hours, my team of four built Poseidon, an all-in-one maritime data platform that uses live data from four sources to train machine learning models that predict the locations of phantom ships. We built it using advanced agentic coding techniques, orchestrating agents across the team, and were finalists in all three of the competition's top tracks.",
       "logo": "/htb.png"
     },
     {
@@ -153,6 +154,16 @@
       },
       "image": "/project-eight.png",
       "featured": true
+    },
+    {
+      "name": "Poseidon",
+      "description": "A live maritime data platform built at HackTheBurgh. It flags ships that switch off AIS while nearby vessels keep reporting, uses machine learning models to predict where silent ships are and which may go dark next, and gives teams shared workspaces with replay and AI briefings.",
+      "tech": ["LightGBM", "Agent Orchestration", "TimescaleDB", "Vultr", "ElevenLabs", "Gemini API"],
+      "links": {
+        "demo": "https://192-248-153-178.sslip.io/",
+        "source": "https://github.com/Hamish-MarshallDawson/Poseidon"
+      },
+      "featured": false
     },
     {
       "name": "Lumina",
