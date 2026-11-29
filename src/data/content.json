@@ -5,7 +5,16 @@
     "tagline": "Software engineer focused on AI, machine learning and data engineering",
     "cta": "Get in touch",
     "location": "Edinburgh, Scotland",
-    "now": "Currently building at STMicroelectronics, based in Edinburgh."
+    "now": "Currently building at STMicroelectronics, based in Edinburgh.",
+    "currentProject": {
+      "name": "The Daily Fare",
+      "url": "https://thedailyfare.app",
+      "images": {
+        "light": "/images/the-daily-fare-light.webp",
+        "dark": "/images/the-daily-fare-dark.webp"
+      },
+      "alt": "The Daily Fare: play today's puzzle at thedailyfare.app"
+    }
   },
   "social": {
     "github": "https://github.com/JakeCallcut",

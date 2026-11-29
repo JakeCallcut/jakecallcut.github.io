@@ -4,9 +4,11 @@ import HalftoneArt from '../HalftoneArt';
 import { STATUES, randomOtherIndex } from '../../lib/artworks';
 import LocalTime from '../LocalTime';
 import { GitHubIcon, LinkedInIcon, MailIcon } from '../BrandIcons';
+import { useTheme } from '../../lib/theme';
 import content from '../../data/content.json';
 
 const { hero, social, contact } = content;
+const { currentProject } = hero;
 
 const LINKS = [
   { label: 'LinkedIn', href: social.linkedin, Icon: LinkedInIcon, external: true },
@@ -21,6 +23,7 @@ const keepDatesTogether = (text: string) => text.replace(/c\. /g, 'c.\u00a0').re
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
   const reduceMotion = useReducedMotion();
+  const theme = useTheme();
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
   const statueY = useTransform(scrollYProgress, [0, 1], ['0%', reduceMotion ? '0%' : '8%']);
   // Start on the Winged Victory; clicking morphs to a different statue at random.
@@ -95,12 +98,37 @@ export default function Hero() {
               {hero.tagline.replace(/-/g, '\u2011')}.
             </motion.p>
 
+            {/* Current project, floating like a small ad above "Now" */}
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 1.0, ease }}
+              className="mt-10 ml-auto w-full max-w-[340px] lg:mt-auto"
+            >
+              <p className="label mb-2 text-muted">Current Project:</p>
+              <a
+                href={currentProject.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ad-float block"
+              >
+                <img
+                  src={currentProject.images[theme]}
+                  alt={currentProject.alt}
+                  width={800}
+                  height={200}
+                  decoding="async"
+                  className="block h-auto w-full"
+                />
+              </a>
+            </motion.div>
+
             {/* Now + actions, sharing a baseline with the statue caption */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 1.05, ease }}
-              className="mt-10 grid grid-cols-1 gap-6 border-t border-line pt-5 sm:grid-cols-2 sm:items-end lg:mt-auto"
+              className="mt-8 grid grid-cols-1 gap-6 border-t border-line pt-5 sm:grid-cols-2 sm:items-end"
             >
               <div>
                 <p className="label mb-3 text-muted">Now</p>
