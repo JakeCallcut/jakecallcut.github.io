@@ -247,37 +247,9 @@
   animation: statue-reveal 2.2s var(--ease-out-expo) 150ms both;
 }
 
-/* Current-project banner: bobs gently like a hanging ad, lifts on hover */
-@keyframes ad-float {
-  0%,
-  100% {
-    transform: translateY(0) rotate(-0.6deg);
-    box-shadow: 0 6px 14px -8px rgb(0 0 0 / 0.4);
-  }
-  50% {
-    transform: translateY(-4px) rotate(0.6deg);
-    box-shadow: 0 10px 18px -10px rgb(0 0 0 / 0.3);
-  }
-}
-
-.ad-float {
-  animation: ad-float 6s ease-in-out infinite;
-  transition: filter 300ms ease;
-}
-
-.ad-float:hover,
-.ad-float:focus-visible {
-  animation-play-state: paused;
-  filter: brightness(1.04);
-}
-
 @media (prefers-reduced-motion: reduce) {
   .statue-reveal {
     animation: none;
-  }
-  .ad-float {
-    animation: none;
-    box-shadow: 0 6px 14px -8px rgb(0 0 0 / 0.4);
   }
   html {
     scroll-behavior: auto;

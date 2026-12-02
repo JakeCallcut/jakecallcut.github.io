@@ -5,16 +5,7 @@
     "tagline": "Software engineer focused on AI, machine learning and data engineering",
     "cta": "Get in touch",
     "location": "Edinburgh, Scotland",
-    "now": "Currently building at STMicroelectronics, based in Edinburgh.",
-    "currentProject": {
-      "name": "The Daily Fare",
-      "url": "https://thedailyfare.app",
-      "images": {
-        "light": "/images/the-daily-fare-light.webp",
-        "dark": "/images/the-daily-fare-dark.webp"
-      },
-      "alt": "The Daily Fare: play today's puzzle at thedailyfare.app"
-    }
+    "now": "Currently building at STMicroelectronics, based in Edinburgh."
   },
   "social": {
     "github": "https://github.com/JakeCallcut",
@@ -29,6 +20,14 @@
     "toolbox": ["Git", "GitHub", "Docker", "Azure", "Kubernetes", "Jupyter", "VS Code", "AI-Assisted Development"]
   },
   "experience": [
+    {
+      "company": "JPMorganChase",
+      "role": "Software Engineer",
+      "period": "Sep 2027 — Incoming",
+      "location": "Glasgow, Scotland",
+      "logo": "/jpmccfg.png",
+      "bullets": []
+    },
     {
       "company": "STMicroelectronics",
       "role": "AI & Machine Learning Engineer Intern",

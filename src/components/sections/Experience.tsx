@@ -40,14 +40,16 @@ export default function Experience() {
                 <p className="mt-2 text-[15px] text-ink-2">{item.role}</p>
               </div>
             </div>
-            <ul className="space-y-3 text-[15px] leading-relaxed text-ink-2 lg:col-span-5">
-              {item.bullets.map(bullet => (
-                <li key={bullet} className="grid grid-cols-[1.25rem_1fr]">
-                  <span aria-hidden="true" className="text-muted">—</span>
-                  <span>{bullet}</span>
-                </li>
-              ))}
-            </ul>
+            {item.bullets.length > 0 && (
+              <ul className="space-y-3 text-[15px] leading-relaxed text-ink-2 lg:col-span-5">
+                {item.bullets.map(bullet => (
+                  <li key={bullet} className="grid grid-cols-[1.25rem_1fr]">
+                    <span aria-hidden="true" className="text-muted">—</span>
+                    <span>{bullet}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </Reveal>
         ))}
       </ol>
