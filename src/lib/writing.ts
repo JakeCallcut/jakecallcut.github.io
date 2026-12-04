@@ -6,6 +6,7 @@ export interface WritingPost {
   date: string;
   description: string;
   html: string;
+  markdown: string;
   readingMinutes: number;
 }
 
@@ -63,6 +64,7 @@ const posts = Object.entries(writingFiles)
       date: frontmatter.date ?? '',
       description: frontmatter.description ?? '',
       html: marked.parse(content, { breaks: true }) as string,
+      markdown: content.trim(),
       readingMinutes,
     } satisfies WritingPost;
   })

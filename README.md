@@ -27,6 +27,7 @@ npm run preview # serve the production build locally
 - **Profile content**: hero text, the "Now" line, social links, experience, education, skills, projects and contact details all live in [`src/data/content.json`](src/data/content.json). Projects with `"featured": true` get a large card; the rest appear in the archive list.
 - **Writing**: each post is a markdown file in [`src/content/writing/`](src/content/writing) with `title`, `date` and `description` frontmatter. Add new posts to [`public/sitemap.xml`](public/sitemap.xml) as well.
 - **CV**: the download links point at `public/Jake_Callcut.pdf` (set in [`src/lib/sections.ts`](src/lib/sections.ts)).
+- **Agent-readable copies**: `npm run build` runs [`scripts/generate-agent-files.mjs`](scripts/generate-agent-files.mjs), which writes `index.md`, `llms.txt`, `llms-full.txt`, `profile.json`, `posts/<slug>.md`, the Agent Skills index and the ARD catalog (`/.well-known/ai-catalog.json`) into `dist/` from the same content, so they need no separate editing. The page also registers WebMCP tools ([`WebMcpTools`](src/components/WebMcpTools.tsx)) for agents running in the browser, and `public/robots.txt` declares the site's Content Signals.
 - **Link preview**: `public/og-image.png` is the 1200×630 card shown when the site is shared.
 
 ## Design system

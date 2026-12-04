@@ -135,6 +135,40 @@ describe('Portfolio Smoke Test', () => {
     expect(window.location.pathname).toBe('/writing/why-does-tech-have-taste');
   });
 
+  it('registers WebMCP tools that return the site content', async () => {
+    const tools = new Map<string, { execute: (input: Record<string, unknown>) => unknown }>();
+    let signal: AbortSignal | undefined;
+    Object.defineProperty(document, 'modelContext', {
+      configurable: true,
+      value: {
+        registerTool: (tool: { name: string; execute: (input: Record<string, unknown>) => unknown }, options?: { signal?: AbortSignal }) => {
+          tools.set(tool.name, tool);
+          signal = options?.signal;
+          return Promise.resolve();
+        },
+      },
+    });
+
+    try {
+      const { unmount } = render(<App />);
+      await waitFor(() => expect([...tools.keys()].sort()).toEqual(['get_profile', 'get_writing_post', 'list_writing', 'open_page']));
+
+      const textOf = (result: unknown) => (result as { content: { text: string }[] }).content[0].text;
+      expect(textOf(await tools.get('get_profile')!.execute({ part: 'experience' }))).toContain('STMicroelectronics');
+      expect(textOf(await tools.get('get_writing_post')!.execute({ slug: 'why-does-tech-have-taste' }))).toContain(
+        'Why Does Tech Have Taste?',
+      );
+
+      await tools.get('open_page')!.execute({ post: 'why-does-tech-have-taste' });
+      await waitFor(() => expect(window.location.pathname).toBe('/writing/why-does-tech-have-taste'));
+
+      unmount();
+      expect(signal?.aborted).toBe(true);
+    } finally {
+      delete (document as Document & { modelContext?: unknown }).modelContext;
+    }
+  });
+
   it('renders the in-app 404 route for unknown paths', () => {
     window.history.pushState({}, '', '/does-not-exist');
 

@@ -3,6 +3,7 @@ import { MotionConfig } from 'framer-motion';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import ScrollManager from './components/ScrollManager';
+import WebMcpTools from './components/WebMcpTools';
 import Home from './routes/Home';
 import Writing from './routes/Writing';
 import WritingPost from './routes/WritingPost';
@@ -21,6 +22,7 @@ function App() {
     <BrowserRouter>
       <MotionConfig reducedMotion="user">
         <ScrollManager />
+        <WebMcpTools />
         <div className="flex min-h-screen flex-col bg-paper font-sans text-ink">
           <Header />
           <main id="main" className="flex-1">
