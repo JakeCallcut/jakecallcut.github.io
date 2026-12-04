@@ -1,0 +1,280 @@
+# Jake Callcut: Software Engineer
+
+> Software engineer focused on AI, machine learning and data engineering. Based in Edinburgh, Scotland.
+
+Currently building at STMicroelectronics, based in Edinburgh.
+
+Website: https://jakecallcut.dev · CV (PDF): https://jakecallcut.dev/Jake_Callcut.pdf
+
+## About
+
+I'm a software engineer in the final year of an MEng at Heriot-Watt University, with a focus on AI and machine learning. I have built and shipped products at two early-stage startups, including a fault-tolerant control system that runs across multiple machines and a mobile app taken from first design to deployment. At STMicroelectronics I now work on generative AI, fine-tuning diffusion models to produce synthetic wafer imagery for defect detection. I care most about software that keeps working when something fails and about models that are evaluated rigorously.
+
+**Skills:** Python, TypeScript, Rust, Flutter, PyTorch, Hugging Face, Diffusion Models, Pandas
+
+**Toolbox:** Git, GitHub, Docker, Azure, Kubernetes, Jupyter, VS Code, AI-Assisted Development
+
+## Experience
+
+### Software Engineer, JPMorganChase
+
+Sep 2027 — Incoming · Glasgow, Scotland
+
+### AI & Machine Learning Engineer Intern, STMicroelectronics
+
+May 2026 — Present · Edinburgh, Scotland
+
+- Independently researching and implementing state-of-the-art generative AI methods for synthetic data augmentation within the Data and Knowledge Engineering Team, improving defect detection accuracy on semiconductor wafers by 8%.
+- Applying diffusion models with LoRA fine-tuning on proprietary datasets to generate high-fidelity synthetic wafer imagery, increasing available training data by 20%.
+- Utilising PyTorch alongside CNN and transformer architectures to evaluate and benchmark data augmentation strategies.
+
+### Fund Analyst, Heriot-Watt Investment Society
+
+Oct 2026 — Present · Edinburgh, Scotland
+
+- Working in the Technology & Professional Services Team
+
+### Software Engineer, Diamond
+
+Jul 2025 — May 2026 · Glasgow, Scotland
+
+- Independently designed and developed the company's consumer mobile app and companion business platform, delivering end-to-end functionality from UI/UX to deployment.
+- Contributed to investor pitches and funding applications, helping the startup secure grants and investment by showcasing technical feasibility and product potential.
+
+### Software Engineer, GI Healthcare Industries Limited
+
+Aug 2024 — Nov 2025 · Edinburgh, Scotland
+
+- Architected and implemented a multi-machine control system with a custom server–client design using Flutter, TypeScript, and Socket.IO, ensuring a high fault tolerance.
+- Attended stakeholder product demonstrations, engaging with end-users to gather requirements, observe operational needs, and provide feedback to improve system reliability and usability.
+
+### UI/UX Intern, GI Healthcare Industries Limited
+
+Jun 2024 — Aug 2024 · Edinburgh, Scotland
+
+- Designed the front-end interface for a multi-machine control system, from low-fidelity wireframes to developer-ready handoff using Figma. Helping take the company's new product from TRL 3 to TRL 5.
+- Liased with engineers and military personnel to ensure the interface met user needs and operational requirements.
+
+## Projects
+
+### Social Sentiment Analysis for Sector-Level Stock Market Prediction
+
+This project focuses on leveraging social media sentiment analysis to predict stock market trends at the sector level. By analyzing tweets and news articles, the model aims to provide insights into market movements and investor sentiment.
+
+Tech: Python, finBERT, NLP, API, Streamlit
+
+[Source](https://github.com/JakeCallcut/market-sector-sentiment-model)
+
+### Tensor Room
+
+This collaborative AI project allows users to take photos of their room, choose what to change, and describe how to change it. The entire guardrailed pipeline runs locally on GPUs with ~16GB VRAM for full privacy.
+
+Tech: Diffusion Models, Segmentation Models, Quantisation, Local AI, Python, AI Safety
+
+[Source](https://github.com/Hamish-MarshallDawson/TensorRoom)
+
+### Prediction Market Calibration
+
+An end-to-end pipeline to collect, clean, analyse, and visualise data of two popular prediction markets: Kalshi and Polymarket. By wilson intervals and Brier scores, we reveal the calibration of the platforms
+
+Tech: Python, APIs, Pandas, matplotlib, Statistical methods, Data handling
+
+[Source](https://github.com/JakeCallcut/prediction-market-calibration)
+
+### T212 Client
+
+A Rust crate implementing a read-only API client for Trading212, allowing you to report on your account in the terminal using clap for argument parsing.
+
+Tech: Rust, APIs, CLI, clap
+
+[Source](https://github.com/JakeCallcut/t212-client)
+
+### Poseidon
+
+A live maritime data platform built at HackTheBurgh. It flags ships that switch off AIS while nearby vessels keep reporting, uses machine learning models to predict where silent ships are and which may go dark next, and gives teams shared workspaces with replay and AI briefings.
+
+Tech: LightGBM, Agent Orchestration, TimescaleDB, Vultr, ElevenLabs, Gemini API
+
+[Source](https://github.com/Hamish-MarshallDawson/Poseidon) · [Demo](https://192-248-153-178.sslip.io/)
+
+### Lumina
+
+A smart home system integrating IoT hardware with a mobile app. Lumina enables users to control and automate devices through a sleek Flutter interface while syncing with a Raspberry Pi-powered hub in real time.
+
+Tech: Dart, Flutter, Firebase, Socket.IO, Raspberry Pi
+
+[Source](https://github.com/JakeCallcut/Lumina)
+
+### Judging Music by its Cover
+
+This Project involves developing a data mining algorithm in python to fetch a dataset of over 50,000 tracks and training a predictive model to classify test data into genres based on audio features and cover art.
+
+Tech: Python, API, Machine Vision, ML, pandas
+
+### Social Mobility Data Story
+
+This project features an in-depth, rigorous analysis of two datasets from Portuguese education institutions. By using a logistic regression model we assessed graduation probability and dropout risk in order to gain insights on the impact of external features on academic performance.
+
+Tech: Python, Jupyter, pandas, ML, ggplot
+
+[Source](https://github.com/JakeCallcut/Academic-Data-Story)
+
+## Hackathons
+
+### HackTheBurgh XIII
+
+November 2026 · 3× Finalist
+
+In 24 hours, my team of four built Poseidon, an all-in-one maritime data platform that uses live data from four sources to train machine learning models that predict the locations of phantom ships. We built it using advanced agentic coding techniques, orchestrating agents across the team, and were finalists in all three of the competition's top tracks.
+
+### JPMorganChase: Code for Good
+
+October 2026 · Participant
+
+Building for Glasgow Children's Hospital Charity, my team built an AI-powered platform that allows the charity to coordinate its volunteer drivers delivering services to families across Scotland.
+
+## Education
+
+### Heriot-Watt University
+
+MEng Software Engineering · On track for First Class Honours · 2022 — 2027 · Edinburgh, Scotland
+
+### Torquay Boys' Grammar School
+
+A Levels: Maths, Physics, Computer Science · AAA · 2020 — 2022 · Torquay, England
+
+## Writing
+
+- [Why Does Tech Have Taste?](https://jakecallcut.dev/posts/why-does-tech-have-taste.md) (2026-06-29): The analogue style designed to reassure you
+- [The Web Wasn't Built for This](https://jakecallcut.dev/posts/the-web-wasnt-built-for-this.md) (2026-05-19): How the internet changes when there's a new visitor
+
+## Contact
+
+I'm always open to discussing new opportunities, collaborations, or side projects. Please do drop me a message.
+
+- Email: contact@jakecallcut.dev
+- GitHub: https://github.com/JakeCallcut
+- LinkedIn: https://www.linkedin.com/in/j-callcut
+- Kaggle: https://www.kaggle.com/jakecal
+
+---
+
+# Why Does Tech Have Taste?
+
+By Jake Callcut · 2026-06-29
+
+> The analogue style designed to reassure you
+
+Original: https://jakecallcut.dev/writing/why-does-tech-have-taste
+
+An emerging unique visual style has been adopted by some of the biggest names in tech and whether its intentional, reactionary, or accidental, its clear that the trend reflects a shift in visual culture centered around trust and authenticity.
+
+## When Technology Wasn't Cool
+
+Turning back time to the early business PCs from IBM and the classic calculators and watches from Casio in the 1970s, there was an undoubted, function-first design language. With visible ports, grey and beige plastic, its clear that there was no market pressure to make technology desirable. More broadly this reflected an enthusiast culture where rawness and ugliness signified authenticity and proper functionality.
+
+## The Commercial Turn
+
+Perhaps the most iconic product in early consumer technology is the iMac G3. Released in 1998 and designed by Jony Ive, the iMac G3 featured a colourful, egg-shaped, all-in-one case which became the catalyst of personal computing where appearance became the main selling point. Later on, the sequential release of products like the iPod, iPhone, Beats by Dre, and even the Volkswagen Beetle cemented the glossy and colourful aesthetic designed to create desire and inspiration.
+
+<center><img src="/images/imac-g3.png" alt="iMac G3 Advertisement" width="800"/></center>
+
+## How Tech Became the Villain
+
+Although it is somewhat controversial and difficult to pinpoint, somewhere in the late 2010s this once aspirational sector became viewed with suspicion and restraint. The NSA revelations, where major tech companies were sharing data with government surveillance programs, marked a serious breach of public trust. This, along with other scandals involving poor labour conditions and electoral manipulation prompted serious regulatory response with legislation such as GDPR and CCPA signed into law by the EU and California respectively in 2018.
+
+Lately, the inception of mainstream generative AI gave a lot of people a genuine fear about job displacement, and massively upset the creative industry of writers, artists, and actors. After most people had accepted that their data was being used and misused, this became more about the outsourcing and extraction of intellectual and creative work.  
+
+A cultural shift toward 'switching off' and not interacting with technology is in play, fuelled by widespread concern about things like the AI, environmental impact of data centres, or the marriage of defence and technology. This forms the final and current wave of technology skepticism, where environmental impacts/water usage are no longer covert, and military tech contracts are openly discussed and marketed. All of this has built a villainous image for the tech industry which was once an exciting sector built on design and aspiration.  
+
+
+## The Industry Response
+
+Broadsheet style, warm-beige, serif fonts, 35mm film advertisements. All techniques used in marketing material and software by a plethora of AI-adjacent companies like Anthropic, Apple, Granola, Harvey, and OpenAI. This backward shift in design language has been documented in most areas of modern life, but the direct communication from tech companies is a clear message that rough, vintage style is a mark of authenticity. 
+
+### Case Study: The Palantir Chore Coat
+
+on 30th April 2026, as part of their new 'tradecraft' collection, American software powerhouse *Palantir* released the 'Lightweight Chore Coat' in blue and black, which sold out quickly. The jacket features the brand's logo on the breast pocket and even an enscription of a quote from the CTO on the inner lining.
+
+<center><img src="/images/chore-coat.png" alt="Inner patch of the Palantir Chore Coat" width="800"/></center>
+
+The release of this jacket, and a Palantir clothing and accessory line in general marks a significant change in brand communication. A government contracted software company releasing fashion products would have been unthinkable before.
+
+The irony of a company with upwards of a $300b market capitalisation releasing clothes with a history of artisinal French labour and the European creative class is perhaps intentional, but does come across as an imitation and playing into an all-american industrial falsehood. Either way, the message is clear, big industry is developing a tasteful style which is hard to ignore.
+
+### Case Study: The Apple TV Intro
+
+A more positive example of dedication to craft and process is the new(ish) Apple TV intro. First introduced in November of 2025, the 5 second clip with 16 terabytes of raw footage and rich audio behind it, contains zero CGI or 3D rendering.
+
+<center><img src="/images/apple-tv-intro.png" alt="Freezeframe of the Apple TV intro" width="800"/></center>
+
+The team at Apple, in collaboration with TBWA\Media Arts Lab and Optical Arts hand crafted, real translucent glass apples and used a manual rotation of the sculpture to acheive the shimmering cinematics.
+
+Alongside the short clip, Apple released an official behind the scenes video showing the audio and visual work. Displaying a knowing awareness of the companies own tasteful implementation.
+
+Both cases point to the same underlying fact: taste has become load-bearing in a way it wasn't a decade ago. What's harder to answer is whether that's a sign of an industry maturing, learning to communicate honestly after years of opacity, or an industry that has simply found a new material to manufacture trust from, cheaper and faster than earning it the old way.
+
+> References & Further Reading:
+_<small>https://cmr.berkeley.edu/2025/12/authenticity-in-the-age-of-ai/</small>_
+_<small>https://www.creativereview.co.uk/typography-trends-2024-monotype/</small>_
+
+---
+
+# The Web Wasn't Built for This
+
+By Jake Callcut · 2026-05-19
+
+> How the internet changes when there's a new visitor
+
+Original: https://jakecallcut.dev/writing/the-web-wasnt-built-for-this
+
+## How We Got Here
+
+Since the conception of the web in 1989 as a simple information network, it has been built and consumed by humans with the goal of easy access. What this means for a modern day website is clean, simple, user interfaces following classical user experience rules which allow humans to more easily find information.
+
+Of course, it hasn't always been this way, the methods of human interaction with the web have gone through many stages. From terminal-based interaction before mice, to simple web pages for early computers, then complex frameworks for rendering web apps, and more recently a mobile-first adoption in the mid 2010s. This shows how the architecture of web pages and platforms is moulded by the end-users and driven by demand.
+
+Perhaps the biggest shift will come when the next cohort of internet users may not be human.
+
+## The Rise of AI Agents
+
+Although AI agents have been around for a long time, their availability to the public came alongside the rise of Large Language Models, meaning they had the capability to reason, act, use memory, and retrieve real-time data. These agents exist in many forms and are often specialised for a specific domain like finance or healthcare but they share a common dependency on the web. Pulling price data, filling out forms, and checking inventory all require them to interact with systems largely designed for humans. Although this kind of  autonomous agents make up roughly 2% of web traffic, it is the fastest growing sector and increasingly being led by individual desires. Sectors like retail, e-commerce and travel have seen a 587% increase in automated traffic. The explosive rise of personal AI assistants like [OpenClaw](https://openclaw.ai) or [Hermes Agent](https://hermes-agent.nousresearch.com) just show the demand for task-oriented agents. Of course, when you are an autonomous agent, the visual hierarchy or cognitive load of a website aren't relevant, you're far more concerned with speed and efficiency so suddenly, these existing interfaces are no longer suitable.
+
+## Our Best Answers
+
+The most comprehensive solution is [the Model Context Protocol](https://modelcontextprotocol.io/) (MCP) developed by *Anthropic*. This acts as an AI-native interface between traditional platforms and AI applications, allowing a universal form of communication. By leveraging this, businesses and platforms can expose themselves to more AI agent traffic.
+
+<center><img src="/images/mcp.png" alt="Diagram Showing MCP Operation" width="800"/></center>
+
+The drawback is that its very developer-facing, requiring significant overhead for a non-technical business to set up. For example, a museum or library may not have the resources to set this up, setting important services further behind in the modern world. Given a scenario where an agent is asked to book a museum ticket on a site without an MCP server, it initiates a process called 'Browser Automation' where it will attempt to interact with the site in the way a human would. This process is used by companies like [Browser Use](https://browser-use.com) and is built into many mainstream chatbots. Browser automation works but is vulnerable to complex changing interfaces, CAPTCHAs, or checkout flows.
+
+A more lightweight solution proposed by Jeremy Howard is [*llms.txt*](https://llmstxt.org), a standardised file to be included in the source code of websites, acting as a guide for large language models interacting with the site. an example may look like this:
+
+```
+# Riverside Museum
+> Local history museum in the centre of town.
+
+## Visit
+- [Opening hours](https://riverside-museum.example.com/hours)
+- [Admission](https://riverside-museum.example.com/admission)
+- [Getting here](https://riverside-museum.example.com/getting-here)
+
+## Collections
+- [Local history](https://riverside-museum.example.com/collections/local-history)
+- [Fine art](https://riverside-museum.example.com/collections/fine-art)
+
+## Exhibitions
+- [Current exhibitions](https://riverside-museum.example.com/exhibitions)
+```
+
+This standard is much more accessible to less tech-facing businesses and offers more exposure to the world of agents with very little overhead. Most web pages already integrate similar technologies, using files like `robots.txt` or `sitemap.xml` which enable search engines to navigate and index the site. 
+
+But a text file describing the structure and usage of the site has obvious limitations. Primarily, the file doesn't act as a proper interface, booking a ticket or submitting a form becomes difficult, and of course the file cannot support dynamic pricing or complex updating sites.
+
+## The Two-Tier Web
+
+The aforementioned solutions point to an undeniable fact that there is no magic bullet to allow AI agents to interact with our existing systems. Sophisticated platforms with enough engineering resources can build complex MCP servers, smaller businesses may implement a guide for agents, and everything else will be left to the best guesses from browser automation. Either way, the assumption that internet users are human, is largely outdated and our current systems may need a large overhaul. The lasting results of this could be a two-tier web, where AI can seamlessly interact with some sites but struggle with others in the same way mobile responsiveness divided the web a decade ago. The platforms and businesses which treat AI interaction as a first-class concern will likely have an advantage in a fast-paced world where agents operate all over the web.
+
+> References & Further Reading:
+_<small>https://ia.acs.org.au/article/2026/ai-internet-traffic-surges-as-agents-swarm-the-web.html</small>_
+_<small>https://sqmagazine.co.uk/ai-agent-autonomy-statistics/</small>_

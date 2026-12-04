@@ -1,0 +1,300 @@
+{
+  "hero": {
+    "name": "Jake Callcut",
+    "title": "Software Engineer",
+    "tagline": "Software engineer focused on AI, machine learning and data engineering",
+    "cta": "Get in touch",
+    "location": "Edinburgh, Scotland",
+    "now": "Currently building at STMicroelectronics, based in Edinburgh."
+  },
+  "social": {
+    "github": "https://github.com/JakeCallcut",
+    "linkedin": "https://www.linkedin.com/in/j-callcut",
+    "kaggle": "https://www.kaggle.com/jakecal",
+    "email": "hello@jakecallcut.dev",
+    "website": "https://jakecallcut.dev"
+  },
+  "about": {
+    "bio": "I'm a software engineer in the final year of an MEng at Heriot-Watt University, with a focus on AI and machine learning. I have built and shipped products at two early-stage startups, including a fault-tolerant control system that runs across multiple machines and a mobile app taken from first design to deployment. At STMicroelectronics I now work on generative AI, fine-tuning diffusion models to produce synthetic wafer imagery for defect detection. I care most about software that keeps working when something fails and about models that are evaluated rigorously.",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Rust",
+      "Flutter",
+      "PyTorch",
+      "Hugging Face",
+      "Diffusion Models",
+      "Pandas"
+    ],
+    "toolbox": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Azure",
+      "Kubernetes",
+      "Jupyter",
+      "VS Code",
+      "AI-Assisted Development"
+    ]
+  },
+  "experience": [
+    {
+      "company": "JPMorganChase",
+      "role": "Software Engineer",
+      "period": "Sep 2027 — Incoming",
+      "location": "Glasgow, Scotland",
+      "logo": "/jpmccfg.png",
+      "bullets": []
+    },
+    {
+      "company": "STMicroelectronics",
+      "role": "AI & Machine Learning Engineer Intern",
+      "period": "May 2026 — Present",
+      "location": "Edinburgh, Scotland",
+      "logo": "/stm.png",
+      "bullets": [
+        "Independently researching and implementing state-of-the-art generative AI methods for synthetic data augmentation within the Data and Knowledge Engineering Team, improving defect detection accuracy on semiconductor wafers by 8%.",
+        "Applying diffusion models with LoRA fine-tuning on proprietary datasets to generate high-fidelity synthetic wafer imagery, increasing available training data by 20%.",
+        "Utilising PyTorch alongside CNN and transformer architectures to evaluate and benchmark data augmentation strategies."
+      ]
+    },
+    {
+      "company": "Heriot-Watt Investment Society",
+      "role": "Fund Analyst",
+      "period": "Oct 2026 — Present",
+      "location": "Edinburgh, Scotland",
+      "logo": "/hwuis.png",
+      "bullets": [
+        "Working in the Technology & Professional Services Team"
+      ]
+    },
+    {
+      "company": "Diamond",
+      "role": "Software Engineer",
+      "period": "Jul 2025 — May 2026",
+      "location": "Glasgow, Scotland",
+      "logo": "/diamond.png",
+      "bullets": [
+        "Independently designed and developed the company's consumer mobile app and companion business platform, delivering end-to-end functionality from UI/UX to deployment.",
+        "Contributed to investor pitches and funding applications, helping the startup secure grants and investment by showcasing technical feasibility and product potential."
+      ]
+    },
+    {
+      "company": "GI Healthcare Industries Limited",
+      "role": "Software Engineer",
+      "period": "Aug 2024 — Nov 2025",
+      "location": "Edinburgh, Scotland",
+      "logo": "/gihealthcare.png",
+      "bullets": [
+        "Architected and implemented a multi-machine control system with a custom server–client design using Flutter, TypeScript, and Socket.IO, ensuring a high fault tolerance.",
+        "Attended stakeholder product demonstrations, engaging with end-users to gather requirements, observe operational needs, and provide feedback to improve system reliability and usability."
+      ]
+    },
+    {
+      "company": "GI Healthcare Industries Limited",
+      "role": "UI/UX Intern",
+      "period": "Jun 2024 — Aug 2024",
+      "location": "Edinburgh, Scotland",
+      "logo": "/gihealthcare.png",
+      "bullets": [
+        "Designed the front-end interface for a multi-machine control system, from low-fidelity wireframes to developer-ready handoff using Figma. Helping take the company's new product from TRL 3 to TRL 5.",
+        "Liased with engineers and military personnel to ensure the interface met user needs and operational requirements."
+      ]
+    }
+  ],
+  "hackathons": [
+    {
+      "name": "HackTheBurgh XIII",
+      "date": "November 2026",
+      "status": "3× Finalist",
+      "description": "In 24 hours, my team of four built Poseidon, an all-in-one maritime data platform that uses live data from four sources to train machine learning models that predict the locations of phantom ships. We built it using advanced agentic coding techniques, orchestrating agents across the team, and were finalists in all three of the competition's top tracks.",
+      "logo": "/htb.png"
+    },
+    {
+      "name": "JPMorganChase: Code for Good",
+      "date": "October 2026",
+      "status": "Participant",
+      "description": "Building for Glasgow Children's Hospital Charity, my team built an AI-powered platform that allows the charity to coordinate its volunteer drivers delivering services to families across Scotland.",
+      "logo": "/jpmccfg.png"
+    }
+  ],
+  "education": [
+    {
+      "University": "Heriot-Watt University",
+      "Programme": "MEng Software Engineering",
+      "grade": "On track for First Class Honours",
+      "period": "2022 — 2027",
+      "image": "/education-one.png",
+      "location": "Edinburgh, Scotland"
+    },
+    {
+      "University": "Torquay Boys' Grammar School",
+      "Programme": "A Levels: Maths, Physics, Computer Science",
+      "grade": "AAA",
+      "period": "2020 — 2022",
+      "image": "/education-two.png",
+      "location": "Torquay, England"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Sentiment Analysis for Sector-Level Stock Market Prediction",
+      "description": "This project focuses on leveraging social media sentiment analysis to predict stock market trends at the sector level. By analyzing tweets and news articles, the model aims to provide insights into market movements and investor sentiment.",
+      "tech": [
+        "Python",
+        "finBERT",
+        "NLP",
+        "API",
+        "Streamlit"
+      ],
+      "links": {
+        "demo": "https://demo.url",
+        "source": "https://github.com/JakeCallcut/market-sector-sentiment-model"
+      },
+      "image": "/project-three.png",
+      "featured": true
+    },
+    {
+      "name": "Tensor Room",
+      "description": "This collaborative AI project allows users to take photos of their room, choose what to change, and describe how to change it. The entire guardrailed pipeline runs locally on GPUs with ~16GB VRAM for full privacy.",
+      "tech": [
+        "Diffusion Models",
+        "Segmentation Models",
+        "Quantisation",
+        "Local AI",
+        "Python",
+        "AI Safety"
+      ],
+      "links": {
+        "demo": "https://demo.url",
+        "source": "https://github.com/Hamish-MarshallDawson/TensorRoom"
+      },
+      "image": "/project-two.png",
+      "featured": true
+    },
+    {
+      "name": "Prediction Market Calibration",
+      "description": "An end-to-end pipeline to collect, clean, analyse, and visualise data of two popular prediction markets: Kalshi and Polymarket. By wilson intervals and Brier scores, we reveal the calibration of the platforms",
+      "tech": [
+        "Python",
+        "APIs",
+        "Pandas",
+        "matplotlib",
+        "Statistical methods",
+        "Data handling"
+      ],
+      "links": {
+        "demo": "https://demo.url",
+        "source": "https://github.com/JakeCallcut/prediction-market-calibration"
+      },
+      "image": "/project-seven.png",
+      "featured": true
+    },
+    {
+      "name": "T212 Client",
+      "description": "A Rust crate implementing a read-only API client for Trading212, allowing you to report on your account in the terminal using clap for argument parsing.",
+      "tech": [
+        "Rust",
+        "APIs",
+        "CLI",
+        "clap"
+      ],
+      "links": {
+        "demo": "https://demo.url",
+        "source": "https://github.com/JakeCallcut/t212-client"
+      },
+      "image": "/project-eight.png",
+      "featured": true
+    },
+    {
+      "name": "Poseidon",
+      "description": "A live maritime data platform built at HackTheBurgh. It flags ships that switch off AIS while nearby vessels keep reporting, uses machine learning models to predict where silent ships are and which may go dark next, and gives teams shared workspaces with replay and AI briefings.",
+      "tech": [
+        "LightGBM",
+        "Agent Orchestration",
+        "TimescaleDB",
+        "Vultr",
+        "ElevenLabs",
+        "Gemini API"
+      ],
+      "links": {
+        "demo": "https://192-248-153-178.sslip.io/",
+        "source": "https://github.com/Hamish-MarshallDawson/Poseidon"
+      },
+      "featured": false
+    },
+    {
+      "name": "Lumina",
+      "description": "A smart home system integrating IoT hardware with a mobile app. Lumina enables users to control and automate devices through a sleek Flutter interface while syncing with a Raspberry Pi-powered hub in real time.",
+      "tech": [
+        "Dart",
+        "Flutter",
+        "Firebase",
+        "Socket.IO",
+        "Raspberry Pi"
+      ],
+      "links": {
+        "demo": "https://demo.url",
+        "source": "https://github.com/JakeCallcut/Lumina"
+      },
+      "image": "/project-one.png",
+      "featured": false
+    },
+    {
+      "name": "Judging Music by its Cover",
+      "description": "This Project involves developing a data mining algorithm in python to fetch a dataset of over 50,000 tracks and training a predictive model to classify test data into genres based on audio features and cover art.",
+      "tech": [
+        "Python",
+        "API",
+        "Machine Vision",
+        "ML",
+        "pandas"
+      ],
+      "links": {
+        "demo": "https://demo.url",
+        "source": ""
+      },
+      "image": "/project-four.png",
+      "featured": false
+    },
+    {
+      "name": "Social Mobility Data Story",
+      "description": "This project features an in-depth, rigorous analysis of two datasets from Portuguese education institutions. By using a logistic regression model we assessed graduation probability and dropout risk in order to gain insights on the impact of external features on academic performance.",
+      "tech": [
+        "Python",
+        "Jupyter",
+        "pandas",
+        "ML",
+        "ggplot"
+      ],
+      "links": {
+        "demo": "https://demo.url",
+        "source": "https://github.com/JakeCallcut/Academic-Data-Story"
+      },
+      "image": "/project-five.png",
+      "featured": false
+    }
+  ],
+  "contact": {
+    "email": "contact@jakecallcut.dev",
+    "note": "I'm always open to discussing new opportunities, collaborations, or side projects. Please do drop me a message."
+  },
+  "writing": [
+    {
+      "slug": "why-does-tech-have-taste",
+      "title": "Why Does Tech Have Taste?",
+      "date": "2026-06-29",
+      "description": "The analogue style designed to reassure you",
+      "page": "https://jakecallcut.dev/writing/why-does-tech-have-taste",
+      "markdown": "https://jakecallcut.dev/posts/why-does-tech-have-taste.md"
+    },
+    {
+      "slug": "the-web-wasnt-built-for-this",
+      "title": "The Web Wasn't Built for This",
+      "date": "2026-05-19",
+      "description": "How the internet changes when there's a new visitor",
+      "page": "https://jakecallcut.dev/writing/the-web-wasnt-built-for-this",
+      "markdown": "https://jakecallcut.dev/posts/the-web-wasnt-built-for-this.md"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Jake Callcut
+
+> Personal site of Jake Callcut, software engineer focused on AI, machine learning and data engineering. Based in Edinburgh, Scotland.
+
+## Profile
+
+- [Profile (markdown)](https://jakecallcut.dev/index.md): about, experience, projects, hackathons, education and contact
+- [Profile (JSON)](https://jakecallcut.dev/profile.json): the same content as structured data
+- [CV (PDF)](https://jakecallcut.dev/Jake_Callcut.pdf)
+
+## Writing
+
+- [Why Does Tech Have Taste?](https://jakecallcut.dev/posts/why-does-tech-have-taste.md): The analogue style designed to reassure you
+- [The Web Wasn't Built for This](https://jakecallcut.dev/posts/the-web-wasnt-built-for-this.md): How the internet changes when there's a new visitor
+
+## Optional
+
+- [Everything in one file](https://jakecallcut.dev/llms-full.txt)

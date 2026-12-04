@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "jake-callcut-profile",
+      "type": "skill-md",
+      "description": "Look up Jake Callcut's experience, projects, writing and contact details from jakecallcut.dev.",
+      "url": "/.well-known/agent-skills/jake-callcut-profile/SKILL.md",
+      "digest": "sha256:6755b271cbfedbc560cb308dd5fdd780cbd962a686306149021b1c315a88dd5a"
+    }
+  ]
+}

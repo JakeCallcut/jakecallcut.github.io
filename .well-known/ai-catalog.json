@@ -1,0 +1,91 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Jake Callcut, Software Engineer",
+    "identifier": "did:web:jakecallcut.dev",
+    "url": "https://jakecallcut.dev"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:jakecallcut.dev:profile:markdown",
+      "displayName": "Jake Callcut: profile",
+      "description": "Jake Callcut's experience, projects, hackathons, education and contact details as markdown.",
+      "type": "text/markdown",
+      "url": "https://jakecallcut.dev/index.md",
+      "digest": "sha256:5fac5dbcac484da811a906bf537f963dcb87cc6ceb0f4afd7be736914432b9e0",
+      "representativeQueries": [
+        "What is Jake Callcut's work experience?",
+        "What projects has Jake Callcut built?",
+        "How do I contact Jake Callcut?"
+      ]
+    },
+    {
+      "identifier": "urn:air:jakecallcut.dev:profile:json",
+      "displayName": "Jake Callcut: profile data",
+      "description": "The same profile as structured JSON, including the list of writing posts.",
+      "type": "application/json",
+      "url": "https://jakecallcut.dev/profile.json",
+      "representativeQueries": [
+        "List Jake Callcut's skills and tools",
+        "Where has Jake Callcut worked and when?",
+        "What did Jake Callcut study?"
+      ]
+    },
+    {
+      "identifier": "urn:air:jakecallcut.dev:docs:llms-txt",
+      "displayName": "llms.txt",
+      "description": "Index of the machine-readable resources on this site.",
+      "type": "text/markdown",
+      "url": "https://jakecallcut.dev/llms.txt",
+      "digest": "sha256:1f0f5e78cd26f12281ebadd4369e108cb200da3a8edb3de81e3c56dacaf95b13",
+      "representativeQueries": [
+        "What can I read about Jake Callcut on jakecallcut.dev?",
+        "Jake Callcut site overview"
+      ]
+    },
+    {
+      "identifier": "urn:air:jakecallcut.dev:skills:index",
+      "displayName": "Agent Skills index",
+      "description": "Agent skill describing how to look up Jake Callcut's profile and writing.",
+      "type": "application/json",
+      "url": "https://jakecallcut.dev/.well-known/agent-skills/index.json",
+      "digest": "sha256:dc67bcf85549dc545b59846b842a4b15d448cef159a94f15274b3dccdbf25cb3",
+      "representativeQueries": [
+        "Agent skills for jakecallcut.dev",
+        "How should an agent read Jake Callcut's site?"
+      ]
+    },
+    {
+      "identifier": "urn:air:jakecallcut.dev:document:cv",
+      "displayName": "Jake Callcut: CV",
+      "type": "application/pdf",
+      "url": "https://jakecallcut.dev/Jake_Callcut.pdf",
+      "representativeQueries": [
+        "Jake Callcut CV",
+        "Jake Callcut resume"
+      ]
+    },
+    {
+      "identifier": "urn:air:jakecallcut.dev:writing:why-does-tech-have-taste",
+      "displayName": "Why Does Tech Have Taste?",
+      "description": "The analogue style designed to reassure you",
+      "type": "text/markdown",
+      "url": "https://jakecallcut.dev/posts/why-does-tech-have-taste.md",
+      "representativeQueries": [
+        "Why Does Tech Have Taste?",
+        "Jake Callcut on the analogue style designed to reassure you"
+      ]
+    },
+    {
+      "identifier": "urn:air:jakecallcut.dev:writing:the-web-wasnt-built-for-this",
+      "displayName": "The Web Wasn't Built for This",
+      "description": "How the internet changes when there's a new visitor",
+      "type": "text/markdown",
+      "url": "https://jakecallcut.dev/posts/the-web-wasnt-built-for-this.md",
+      "representativeQueries": [
+        "The Web Wasn't Built for This",
+        "Jake Callcut on how the internet changes when there's a new visitor"
+      ]
+    }
+  ]
+}
