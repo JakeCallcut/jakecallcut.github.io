@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "jakecallcut-dev",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Deep links such as /writing/<slug> serve index.html, and React Router takes over.
+    "not_found_handling": "single-page-application"
+  }
+}
