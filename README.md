@@ -67,19 +67,18 @@ src/
   routes/               Home, Writing, WritingPost, NotFound
   styles/globals.css    tokens, Tailwind setup, component styles
   tests/                smoke tests
-public/                 images, CV, favicons, sitemap, 404 fallback
+public/                 images, CV, favicons, sitemap
 ```
 
 ## Routing
 
 The home page holds every section, reached by anchor links (`/#work`, `/#experience`, `/#about`, `/#writing`, `/#contact`). Writing has its own pages at `/writing` and `/writing/:slug`, and the old `/projects`, `/experience`, `/about` and `/contact` URLs redirect to their sections. Unknown paths show an in-app 404.
 
-Because GitHub Pages only serves static files, [`public/404.html`](public/404.html) redirects deep links to `/?p=<path>`, and [`githubPagesRedirect.ts`](src/lib/githubPagesRedirect.ts) restores the original URL before the app renders.
+Cloudflare serves `index.html` for any path that isn't a file, so deep links work without redirects.
 
 ## Deployment
 
-- `main` is the development branch. Pushing to it runs the [deploy workflow](.github/workflows/deploy.yml), which builds the site and publishes `dist/` to `gh-pages`.
-- `gh-pages` holds the build output served by GitHub Pages at the custom domain in `public/CNAME`. It has to live in `public/` so it is copied into every build; the deploy replaces the whole branch, so a `CNAME` anywhere else gets deleted and the custom domain is lost.
+Pushing to `main` builds the site and deploys it to Cloudflare Workers at [jakecallcut.dev](https://jakecallcut.dev). The domains and asset settings are in [`wrangler.jsonc`](wrangler.jsonc).
 
 ## Mobile
 

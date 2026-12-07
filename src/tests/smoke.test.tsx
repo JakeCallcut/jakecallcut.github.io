@@ -4,7 +4,6 @@ import '@testing-library/jest-dom/vitest';
 import { afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import App from '../App';
 import { STATUES } from '../lib/artworks';
-import { restoreGithubPagesRedirect } from '../lib/githubPagesRedirect';
 
 beforeAll(() => {
   Object.defineProperty(window, 'matchMedia', {
@@ -124,15 +123,6 @@ describe('Portfolio Smoke Test', () => {
 
     await waitFor(() => expect(window.location.pathname + window.location.hash).toBe('/#work'));
     expect(screen.getByRole('heading', { level: 1, name: 'Jake Callcut' })).toBeInTheDocument();
-  });
-
-  it('restores a GitHub Pages redirect target into the browser path', () => {
-    window.history.pushState({}, '', '/?p=%2Fwriting%2Fwhy-does-tech-have-taste');
-
-    const restored = restoreGithubPagesRedirect();
-
-    expect(restored).toBe(true);
-    expect(window.location.pathname).toBe('/writing/why-does-tech-have-taste');
   });
 
   it('registers WebMCP tools that return the site content', async () => {
