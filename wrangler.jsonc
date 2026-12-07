@@ -2,6 +2,11 @@
   "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
   "name": "jakecallcut-dev",
   "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "jakecallcut.dev", "custom_domain": true },
+    // A redirect rule in the Cloudflare dashboard sends www to the bare domain.
+    { "pattern": "www.jakecallcut.dev", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     // Deep links such as /writing/<slug> serve index.html, and React Router takes over.
