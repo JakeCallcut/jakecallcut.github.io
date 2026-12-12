@@ -2,6 +2,8 @@ import { useRef } from 'react';
 import { useInView } from 'framer-motion';
 import SectionHeader from '../SectionHeader';
 import Reveal from '../Reveal';
+import Picture from '../Picture';
+import { PROJECT_SIZES } from '../../lib/pictures';
 import content from '../../data/content.json';
 
 type Project = (typeof content.projects)[number];
@@ -26,8 +28,9 @@ function FeaturedProject({ project, index }: { project: Project; index: number }
         data-in-view={inView || undefined}
         className="relative aspect-[16/10] overflow-hidden border border-line bg-paper-2"
       >
-        <img
+        <Picture
           src={project.image}
+          sizes={PROJECT_SIZES}
           alt=""
           loading="lazy"
           decoding="async"

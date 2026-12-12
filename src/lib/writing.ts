@@ -1,4 +1,5 @@
 import { marked } from 'marked';
+import { POST_IMAGE_SIZES, pictureFor } from './pictures';
 
 export interface WritingPost {
   slug: string;
@@ -41,6 +42,32 @@ function parseFrontmatter(raw: string): { frontmatter: BlogFrontmatter; content:
   return { frontmatter, content };
 }
 
+const attribute = (tag: string, name: string) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
+
+/**
+ * Swaps each <img> in a post for a <picture> of its AVIF and WebP versions, when the build made them.
+ * The height is set from the image's shape, so the page does not jump as pictures load.
+ */
+function withPictures(html: string) {
+  return html.replace(/<img\b[^>]*>/g, tag => {
+    const src = attribute(tag, 'src');
+    const picture = src && pictureFor(src);
+    if (!picture) return tag;
+
+    const width = Number(attribute(tag, 'width')) || picture.img.w;
+    const height = Math.round((width * picture.img.h) / picture.img.w);
+    const rest = tag
+      .replace(/^<img\b|\/?>$/g, '')
+      .replace(/\s(src|width|height|loading|decoding)="[^"]*"/g, '')
+      .trim();
+    const sources = Object.entries(picture.sources)
+      .map(([format, srcSet]) => `<source type="image/${format}" srcset="${srcSet}" sizes="${POST_IMAGE_SIZES}">`)
+      .join('');
+
+    return `<picture>${sources}<img src="${picture.img.src}" ${rest} width="${width}" height="${height}" loading="lazy" decoding="async"></picture>`;
+  });
+}
+
 function estimateReadingTime(content: string) {
   const words = content.trim().split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.ceil(words / 200));
@@ -63,7 +90,7 @@ const posts = Object.entries(writingFiles)
       title: frontmatter.title ?? slug,
       date: frontmatter.date ?? '',
       description: frontmatter.description ?? '',
-      html: marked.parse(content, { breaks: true }) as string,
+      html: withPictures(marked.parse(content, { breaks: true }) as string),
       markdown: content.trim(),
       readingMinutes,
     } satisfies WritingPost;

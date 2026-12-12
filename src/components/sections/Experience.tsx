@@ -1,5 +1,7 @@
 import SectionHeader from '../SectionHeader';
 import Reveal from '../Reveal';
+import Picture from '../Picture';
+import { LOGO_SIZES } from '../../lib/pictures';
 import content from '../../data/content.json';
 
 const { experience, hackathons } = content;
@@ -26,8 +28,9 @@ export default function Experience() {
               <p className="lg:mt-1">{item.location}</p>
             </div>
             <div className="flex items-start gap-5 lg:col-span-4">
-              <img
+              <Picture
                 src={item.logo}
+                sizes={LOGO_SIZES}
                 alt=""
                 width={64}
                 height={64}
@@ -65,8 +68,9 @@ export default function Experience() {
               className={`border-t border-line sm:border-b ${i % 2 ? 'sm:border-l' : ''}`}
             >
               <div className={`flex items-start gap-5 py-6 ${i % 2 ? 'sm:pl-6' : 'sm:pr-6'}`}>
-                <img
+                <Picture
                   src={event.logo}
+                  sizes={LOGO_SIZES}
                   alt=""
                   width={64}
                   height={64}

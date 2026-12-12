@@ -375,6 +375,11 @@
   padding: 0.1rem 0.35rem;
 }
 
+/* Lay out each image as if the <picture> around it were not there. */
+picture {
+  display: contents;
+}
+
 .prose-editorial img {
   display: block;
   max-width: 100%;

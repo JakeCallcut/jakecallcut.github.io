@@ -29,6 +29,7 @@ npm run preview # serve the production build locally
 - **CV**: the download links point at `public/Jake_Callcut.pdf` (set in [`src/lib/sections.ts`](src/lib/sections.ts)).
 - **Agent-readable copies**: `npm run build` runs [`scripts/generate-agent-files.mjs`](scripts/generate-agent-files.mjs), which writes `index.md`, `llms.txt`, `llms-full.txt`, `profile.json`, `posts/<slug>.md`, the Agent Skills index and the ARD catalog (`/.well-known/ai-catalog.json`) into `dist/` from the same content, so they need no separate editing. The page also registers WebMCP tools ([`WebMcpTools`](src/components/WebMcpTools.tsx)) for agents running in the browser, and `public/robots.txt` declares the site's Content Signals.
 - **Link preview**: `public/og-image.png` is the 1200×630 card shown when the site is shared.
+- **Images**: logos, project images and pictures in posts live in `public/` at full size, under the URLs that `content.json` and the posts use. When the site builds, [`src/lib/pictures.ts`](src/lib/pictures.ts) has each one resized and saved as AVIF and WebP, and the pages show those. A new logo or project image in `public/` is picked up automatically, as is a new picture in `public/images/`.
 
 ## Design system
 
